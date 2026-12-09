@@ -1,0 +1,17 @@
+Nombre: Hyrum Lopez Orozco
+Proyecto: DigiPet – Mascota Virtual
+
+Objetivo:
+Crear una mascota virtual que pueda comer, jugar y pasear. El objetivo es mantenerla feliz, saludable y con suficiente comida para que siga viva.
+
+Pasos del programa:
+1. Crear una clase llamada DigiPet.
+2. Inicializar la felicidad, el hambre y la salud en 100.
+3. Crear un método para alimentar a la mascota.
+4. Crear un método para jugar con la mascota.
+5. Crear un método para pasear a la mascota.
+6. Crear un método para pasar el tiempo y disminuir sus niveles.
+7. Verificar si la mascota sigue viva.
+8. Mostrar un menú para que el usuario pueda elegir qué hacer.
+9. Repetir el menú hasta que la mascota muera o el usuario decida salir.
+10. Mostrar el resultado final del juego.
